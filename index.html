@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lior Senator — Fullstack & AI Solutions Engineer</title>
+  <meta name="description" content="Lior Senator — backend/fullstack developer and AI-native engineer. B.Sc. Computer Science, builder of RAG-powered applications. Open to Fullstack and AI Solutions Engineer roles.">
+  <meta property="og:title" content="Lior Senator — Fullstack & AI Solutions Engineer">
+  <meta property="og:description" content="Backend/fullstack developer and AI-native engineer building RAG-powered applications. Open to new opportunities.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply saved theme before first paint to avoid a flash (dark is default)
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="nav-name" href="#top">Lior Senator</a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">☀️</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="hero-kicker">Hi, my name is</p>
+        <h1 class="hero-name">Lior Senator</h1>
+        <p class="hero-headline">Backend developer &amp; AI-native engineer building fullstack, LLM-powered systems.</p>
+        <p class="hero-open">
+          <span class="dot"></span> Open to Fullstack &amp; AI Solutions Engineer roles
+        </p>
+        <div class="hero-links">
+          <a class="btn btn-primary" href="mailto:liorsenator3@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/liorsenator" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/lior-senator/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="profile.jpg" alt="Portrait of Lior Senator">
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="container section">
+      <h2>About</h2>
+      <p class="about-text">
+        I hold a B.Sc. in Computer Science from The Open University of Israel and currently work as a
+        Backend/Fullstack Developer at <strong>Outreach.Risk</strong>, a social-tech venture that helps
+        social workers identify teenagers at risk of self-harm. Before that, I architected an
+        AI civics chatbot that lets students learn independently using RAG and OpenAI embeddings.
+        I'm an AI-native engineer — I design prompt architectures, evaluate model output, and ship
+        production backend code with Python and TypeScript. I also served as an IDF Major (Res.),
+        commanding operational units and keeping critical communication systems running under pressure.
+        I'm looking for my next role as a <strong>Fullstack Engineer</strong> or
+        <strong>AI Solutions Engineer</strong>.
+      </p>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="container section">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+
+        <article class="card">
+          <h3>Civics Education Chatbot</h3>
+          <p>A generative-AI learning app that helps students study civics on their own, without a teacher.
+             I architected the backend and infrastructure: a RAG pipeline with OpenAI embeddings for
+             high-quality retrieval, a Node.js API, a React client, and automated test suites that catch
+             runtime bugs and validate retrieval quality on edge cases.</p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>RAG</li>
+            <li>OpenAI</li>
+            <li>Node.js</li>
+            <li>React</li>
+            <li>MongoDB</li>
+            <li>Docker</li>
+          </ul>
+          <a class="card-link" href="https://github.com/liorsenator/learning2040-demo" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+
+        <article class="card">
+          <h3>Outreach.Risk</h3>
+          <p>A social-tech platform that helps social workers detect situations where teenagers are at risk
+             of hurting themselves. As a Backend/Fullstack Developer I build and review production services —
+             Python/FastAPI and NestJS backends, a React frontend, and AI model evaluation (designing prompting
+             strategies that expose LLM limitations before deployment) — running on Azure with Terraform-managed
+             infrastructure.</p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>NestJS</li>
+            <li>React</li>
+            <li>Azure</li>
+            <li>Terraform</li>
+            <li>Azure OpenAI</li>
+          </ul>
+          <a class="card-link" href="https://github.com/Outrich-Risk" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+
+        <article class="card">
+          <h3>Two-Pass Assembler in C</h3>
+          <p>University systems-programming final project — <strong>grade: 100</strong>. A complete assembler
+             for a custom assembly language, written in C from scratch: macro preprocessor, two-pass
+             compilation with an AST, symbol tables, instruction encoding, and machine-code file output,
+             built with a makefile and manual memory management.</p>
+          <ul class="tags">
+            <li>C</li>
+            <li>Data Structures</li>
+            <li>Compilation</li>
+            <li>Makefile</li>
+          </ul>
+          <a class="card-link" href="https://github.com/liorsenator/C-project" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="container section">
+      <h2>Skills</h2>
+      <div class="skills-groups">
+        <div class="skills-group">
+          <h3>Languages</h3>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Java</li>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>C</li>
+            <li>SQL (PostgreSQL)</li>
+          </ul>
+        </div>
+        <div class="skills-group">
+          <h3>Frameworks</h3>
+          <ul class="tags">
+            <li>React</li>
+            <li>Node.js</li>
+            <li>FastAPI</li>
+            <li>NestJS</li>
+          </ul>
+        </div>
+        <div class="skills-group">
+          <h3>AI &amp; LLM</h3>
+          <ul class="tags">
+            <li>RAG Architecture</li>
+            <li>Prompt Engineering</li>
+            <li>OpenAI API</li>
+            <li>Embeddings</li>
+            <li>Model Evaluation</li>
+          </ul>
+        </div>
+        <div class="skills-group">
+          <h3>Tools</h3>
+          <ul class="tags">
+            <li>Claude Code</li>
+            <li>Codex</li>
+            <li>Cursor</li>
+            <li>Antigravity</li>
+            <li>Postman</li>
+            <li>Docker</li>
+            <li>Git / GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="container section contact">
+      <h2>Get in touch</h2>
+      <p>I'm currently looking for a Fullstack Engineer or AI Solutions Engineer position.
+         If you think I'd be a good fit, I'd love to hear from you.</p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="mailto:liorsenator3@gmail.com">liorsenator3@gmail.com</a>
+        <a class="btn" href="https://github.com/liorsenator" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/lior-senator/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="container">© 2026 Lior Senator</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('theme-toggle');
+    const root = document.documentElement;
+    function syncIcon() {
+      toggle.textContent = root.getAttribute('data-theme') === 'light' ? '🌙' : '☀️';
+    }
+    toggle.addEventListener('click', () => {
+      const light = root.getAttribute('data-theme') === 'light';
+      if (light) {
+        root.removeAttribute('data-theme');
+        localStorage.setItem('theme', 'dark');
+      } else {
+        root.setAttribute('data-theme', 'light');
+        localStorage.setItem('theme', 'light');
+      }
+      syncIcon();
+    });
+    syncIcon();
+  </script>
+
+</body>
+</html>
