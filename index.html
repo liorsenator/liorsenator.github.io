@@ -24,6 +24,7 @@
       <div class="nav-right">
         <div class="nav-links">
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
@@ -67,6 +68,72 @@
         I'm looking for my next role as a <strong>Fullstack Engineer</strong> or
         <strong>AI Solutions Engineer</strong>.
       </p>
+
+      <div class="stats-row">
+        <div class="stat">
+          <div class="stat-num">84</div>
+          <div class="stat-label">GPA · B.Sc. Computer Science</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3×</div>
+          <div class="stat-label">IDF Certificates of Excellence</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">8<span class="stat-unit">yrs</span></div>
+          <div class="stat-label">Leadership as an officer (Major, Res.)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Programming languages I work in</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="container section">
+      <h2>Experience &amp; Education</h2>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-date">2025 – Present</div>
+          <div class="tl-title">Backend Developer</div>
+          <div class="tl-org">Outreach by JuniorZ · social-tech venture</div>
+          <div class="tl-desc">Build and review production backend services (Python/FastAPI, NestJS)
+            in an Agile team, and design prompting strategies to evaluate LLM limitations before deployment.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-date">2025</div>
+          <div class="tl-title">Freelance Software Developer — Civics Education Chatbot</div>
+          <div class="tl-org">Backend &amp; infrastructure</div>
+          <div class="tl-desc">Architected a generative-AI app combining a RAG pipeline with OpenAI
+            embeddings, backed by a Node.js API and React client, with automated test suites validating retrieval quality.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-date">2022 – 2025</div>
+          <div class="tl-title">B.Sc. in Computer Science</div>
+          <div class="tl-org">The Open University of Israel · GPA 84</div>
+          <div class="tl-desc">Systems programming, data structures, algorithms, and software engineering.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-date">2022 – Present</div>
+          <div class="tl-title">IT System Administrator</div>
+          <div class="tl-org">Ruach Dromit · non-profit</div>
+          <div class="tl-desc">Manage organizational digital systems and infrastructure, solving workflow
+            problems for non-technical users.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-date">2017 – 2025</div>
+          <div class="tl-title">Company Commander &amp; Communications Officer (Major, Res.)</div>
+          <div class="tl-org">Israel Defense Forces</div>
+          <div class="tl-desc">Commanded operational units under pressure and ran battalion-level radio and
+            digital networks with zero downtime in critical environments. Awarded 3× Certificates of Excellence.</div>
+        </div>
+
+      </div>
     </section>
 
     <!-- ===== Projects ===== -->
@@ -127,7 +194,85 @@
         </article>
 
       </div>
+
+      <!-- Architecture diagrams -->
+      <div class="arch">
+        <div class="arch-title">How the Civics Chatbot works (RAG pipeline)</div>
+        <div class="arch-flow">
+          <div class="arch-node accent">React Client<small>chat UI</small></div>
+          <span class="arch-arrow">→</span>
+          <div class="arch-node">Node.js API<small>Express · sessions</small></div>
+          <span class="arch-arrow">→</span>
+          <div class="arch-node">Python RAG Service<small>LangChain</small></div>
+          <span class="arch-arrow">→</span>
+          <div class="arch-node accent">OpenAI<small>GPT + embeddings</small></div>
+        </div>
+        <p class="arch-note">Retrieval from a <strong>Chroma</strong> vector store · chat sessions persisted in <strong>MongoDB</strong> · containerized with <strong>Docker</strong>.</p>
+      </div>
+
+      <div class="arch">
+        <div class="arch-title">Outreach.Risk — production infrastructure (Azure)</div>
+        <div class="arch-flow">
+          <div class="arch-node">Browser</div>
+          <span class="arch-arrow">→</span>
+          <div class="arch-node accent">React SPA<small>Azure App Service</small></div>
+          <span class="arch-arrow">→</span>
+          <div class="arch-node">NestJS Backoffice<small>VM · Nginx + SSL</small></div>
+          <span class="arch-arrow">→</span>
+          <div class="arch-node">Services VM<small>internal APIs</small></div>
+        </div>
+        <p class="arch-note">Provisioned with <strong>Terraform</strong> · images from <strong>Azure Container Registry</strong> · data in <strong>MongoDB Atlas</strong> · <strong>Azure OpenAI</strong> for inference.</p>
+      </div>
     </section>
+
+    <!--
+    ===============================================================================
+    OUTREACH IMPACT — before/after chart (HIDDEN — enable once you have real data)
+    ===============================================================================
+    HOW TO ENABLE:
+      1. Replace the placeholder numbers below with your real measured values.
+      2. For each metric set the bar heights: height % = value / max(before, after) * 100.
+      3. Update the delta badge and its class (delta-good / delta-bad).
+      4. To publish it: cut everything between the two comment markers (the opening
+         comment line above and the closing comment line below the section) and paste
+         it just before the "Skills" section.
+    The CSS for this chart already lives in style.css, so it will render immediately.
+
+    <section id="impact" class="container section">
+      <h2>Impact at Outreach.Risk</h2>
+      <p class="about-text">Measured before and after my debugging and backend work across the system.</p>
+      <div class="impact-grid">
+
+        <div class="impact-card">
+          <div class="impact-metric">Profiles reviewed / week</div>
+          <div class="impact-bars">
+            <div class="impact-bar before"><div class="bar" style="height:40%"></div><span class="val">120</span><span class="cap">Before</span></div>
+            <div class="impact-bar after"><div class="bar" style="height:100%"></div><span class="val">300</span><span class="cap">After</span></div>
+          </div>
+          <div class="impact-delta delta-good">▲ +150%</div>
+        </div>
+
+        <div class="impact-card">
+          <div class="impact-metric">System errors / week (lower is better)</div>
+          <div class="impact-bars">
+            <div class="impact-bar before"><div class="bar" style="height:100%"></div><span class="val">45</span><span class="cap">Before</span></div>
+            <div class="impact-bar after"><div class="bar" style="height:18%"></div><span class="val">8</span><span class="cap">After</span></div>
+          </div>
+          <div class="impact-delta delta-good">▼ −82%</div>
+        </div>
+
+        <div class="impact-card">
+          <div class="impact-metric">Avg API latency (lower is better)</div>
+          <div class="impact-bars">
+            <div class="impact-bar before"><div class="bar" style="height:100%"></div><span class="val">800ms</span><span class="cap">Before</span></div>
+            <div class="impact-bar after"><div class="bar" style="height:31%"></div><span class="val">250ms</span><span class="cap">After</span></div>
+          </div>
+          <div class="impact-delta delta-good">▼ −69%</div>
+        </div>
+
+      </div>
+    </section>
+    -->
 
     <!-- ===== Skills ===== -->
     <section id="skills" class="container section">
